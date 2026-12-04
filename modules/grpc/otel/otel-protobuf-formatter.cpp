@@ -557,7 +557,7 @@ ProtobufFormatter::set_syslog_ng_nv_pairs(LogMessage *msg, LogRecord &log_record
   KeyValue *n = log_record.add_attributes();
   n->set_key("n");
   KeyValueList *types = n->mutable_value()->mutable_kvlist_value();
-  KeyValueList *lmvt_to_types_kvlist_mapping[LM_VT_NONE] = { 0 };
+  KeyValueList *lmvt_to_types_kvlist_mapping[LM_VT_NONE + 1] = { 0 };
 
   gpointer user_data[2];
   user_data[0] = types;
